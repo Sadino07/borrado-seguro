@@ -70,8 +70,8 @@ Estos pasos se hacen una sola vez para armar la imagen VHDX que después se clon
    - Elegí `none` para usuario adicional.
    - Elegí `openssh` como servidor SSH.
    - Elegí el disco `sda` y el modo `sys`.
-   - Confirmá el borrado del disco.
-5. Reiniciá la VM y desmontá la ISO del DVD.
+   - Cuando Alpine pida confirmar el formateo del disco virtual de la VM, aceptá. Esto borra el VHD de 8 GB para instalar el sistema; no afecta discos físicos de la computadora.
+5. Reiniciá la VM. Una vez reiniciada, desmontá la ISO del DVD para que la VM arranque desde el disco virtual recién instalado.
 6. Actualizá e instalá los paquetes necesarios:
    ```sh
    apk update
