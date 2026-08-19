@@ -1,0 +1,17 @@
+# Archivos de imagen/disco (no se versionan por tamaño)
+*.vhd
+*.vhdx
+*.vdi
+*.vmdk
+*.raw
+*.img
+*.iso
+
+# Backups y temporales
+*.bak
+*.tmp
+*~
+
+# Windows
+Thumbs.db
+desktop.ini
